@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+nav{
+    width: 100%;
+    padding:2rem;
+}
+#navlist{
+    width: 100%;
+    list-style: none;
+    font-size: 2.5rem;
+     display: flex; 
+     justify-content: space-around;
+     /* margin-left:15px;
+     margin-right: ; */
+     overflow-x: none;
+     padding: 10px;
+     
+}
+.container{
+    height: 100%;
+    width: 100vw;
+    /* # */
+    overflow-x: none; 
+    /* https://grabient.com/HQDgzAbANKDssxCBwCMAWATDADATjBlRG2FnETBROxyk2B1kPWE1RyA?style=linearGradient&steps=7&angle=90 */
+
+background: linear-gradient(90deg, rgba(249, 245, 238, 1.000) 0.000%, rgba(238, 229, 200, 1.000) 16.667%, rgba(211, 209, 180, 1.000) 33.333%, rgba(185, 200, 193, 1.000) 50.000%, rgba(177, 208, 229, 1.000) 66.667%, rgba(192, 227, 255, 1.000) 83.333%, rgba(221, 244, 255, 1.000) 100.000%)
+    
+   
+   
+}
+.navconcontainer{
+    width: 100vw;
+    background-color: #85e6d7dc;
+    min-height: 100px;
+     display: flex; 
+     justify-content:center;
+     align-content: center;
+     position: relative;
+     background-image: radial-gradient( circle farthest-corner at 50.3% 47.3%,  rgba(113,42,92,1) 0.1%, rgba(40,25,46,1) 90% );
+}
+
+#para{
+    font-size: 2.8rem;
+    color: aliceblue;
+
+}
+
+a {  
+    text-decoration: none;
+    color: aliceblue;
+}
+
+#navitems{
+    display: flex;
+    gap:40px;
+}
+
+.footerbox{
+     background-image: radial-gradient( circle farthest-corner at 50.3% 47.3%,  rgba(113,42,92,1) 0.1%, rgba(40,25,46,1) 90% );
+     color: aliceblue;
+     /* position: relative;
+     top: 500px; */
+     width: 100%;
+     text-align: center;
+     min-height:40px ;
+
+}
+footer{
+    width: 100%;
+}
+
+.footerbox p{
+    font-size:2rem ;
+}
+
+.contentBox{
+    width:50% ;
+    margin: auto;
+    /* border: 1px solid #000; */
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap:100px;
+    padding: 3rem;
+    box-shadow: 3px 3px 30px black;
+}
+
+.item {
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.rightbox{
+    position: relative ;
+    overflow:hidden;
+   
+   transition: all 0.3s linear 0s;
+    box-shadow: 1px 1px 10px black;
+    border-radius: 20px;
+    
+   
+}
+.rightbox img{
+ 
+    height:400px;
+    border-radius: 20px;
+   
+    transition-property: all;
+    transition-duration: 0.6s;
+    transition-delay: 0s;
+    transition-timing-function: linear;
+}
+.rightbox:hover{
+    transform: scale(1.1);
+
+}
+
+
+
+.leftbox{
+    display: flex;
+    flex-direction: column;
+    
+    gap: 20px;
+}
+
+.leftbox h2{
+    font-size:2rem;
+}
+
+.IngredientsBox{
+    font-size: 1.3rem;
+}
+
+.recipeBox{
+     font-size: 1.3rem;
+}
+
+.rightbox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(36, 34, 34, 0.713);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s linear 0s;
+}
+
+
+.rightbox:hover .overlay{
+    opacity: 1;
+}
+
+.rightbox .overlay span{
+    color: white;
+    font-size: 1.2rem;
+}
